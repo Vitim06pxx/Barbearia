@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a Barber Club: projeto demonstrativo de barbearia com serviços de corte masculino, barba e estilo. Confira nossa proposta visual.">
+   <meta property="og:title" content="Barber Club | Barbearia Masculina e Estilo">
+    <meta property="og:description" content="Projeto demonstrativo de site para barbearia desenvolvido pela VITRA WEB.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+
+   <title>Barber Club | Barbearia Masculina e Estilo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#inicio" class="logo">
+                BARBER<span>CLUB</span>
+                <small>ESTILO É IDENTIDADE</small>
+            </a>
+
+            <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+            aria-controls="nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="nav" aria-label="Menu principal">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+                <a href="#agendamento" class="nav-button">Agendar horário</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- DESTAQUE PRINCIPAL -->
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="eyebrow">BARBEARIA • ESTILO • PERSONALIDADE</span>
+
+                <h1>
+                    SEU ESTILO.<br>
+                    SUAS <span>REGRAS.</span>
+                </h1>
+
+                <p>
+                    Muito mais que um corte. Uma experiência feita
+                    para quem sabe que estilo também é atitude.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#agendamento" class="btn btn-primary">Agendar horário</a>
+                    <a href="#servicos" class="btn btn-outline">Conhecer serviços</a>
+                </div>
+
+                <div class="hero-info">
+                    <div>
+                        <strong>+500</strong>
+                        <span>Clientes atendidos</span>
+                    </div>
+
+                    <div>
+                        <strong>5 anos</strong>
+                        <span>De experiência</span>
+                    </div>
+
+                    <div>
+                        <strong>100%</strong>
+                        <span>Dedicação ao estilo</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="about section reveal" id="sobre">
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85"
+                        alt="Interior de uma barbearia moderna"
+                    >
+                    <div class="image-label">TRADIÇÃO E MODERNIDADE</div>
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow">CONHEÇA A BARBER CLUB</span>
+
+                    <h2>MAIS QUE UMA<br>BARBEARIA. <span>UM CONCEITO.</span></h2>
+
+                    <p>
+                        Acreditamos que cada detalhe faz diferença.
+                        Por isso, unimos técnicas profissionais,
+                        atendimento personalizado e um ambiente
+                        pensado para você.
+                    </p>
+
+                    <p>
+                        Aqui, cada cliente recebe atenção especial.
+                        Nosso objetivo é valorizar sua identidade
+                        e entregar um resultado que combine com seu estilo.
+                    </p>
+
+                    <a href="#agendamento" class="text-link">VENHA NOS CONHECER →</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SERVIÇOS -->
+        <section class="services section reveal" id="servicos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">O QUE FAZEMOS</span>
+                    <h2>NOSSOS <span>SERVIÇOS</span></h2>
+                    <p>Qualidade em cada detalhe. Escolha seu próximo visual.</p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-number">01</div>
+                        <div class="service-icon" aria-hidden="true">✂</div>
+                        <h3>CORTE MASCULINO</h3>
+                        <p>Cortes clássicos ou modernos, feitos para combinar com você.</p>
+                        <div class="service-bottom">
+                        <a href="#agendamento" class="service-price" data-servico="corte masculino">
+                        <strong>R$ 45,00</strong>
+                        </a>
+                            <span>30 min</span>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-number">02</div>
+                        <div class="service-icon" aria-hidden="true">♜</div>
+                        <h3>BARBA</h3>
+                        <p>Modelagem, acabamento e cuidado para uma barba impecável.</p>
+                        <div class="service-bottom">
+                        <a href="#agendamento" class="service-price" data-servico="barba">
+                        <strong>R$ 35,00</strong>
+                        </a>
+                            <span>25 min</span>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-number">03</div>
+                        <div class="service-icon" aria-hidden="true">✦</div>
+                        <h3>CORTE + BARBA</h3>
+                        <p>O combo ideal para renovar o visual por completo.</p>
+                        <div class="service-bottom">
+                        <a href="#agendamento" class="service-price" data-servico="corte masculino e barba">
+                        <strong>R$ 70,00</strong>
+                        </a>
+                            <span>50 min</span>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FRASE DE IMPACTO -->
+        <section class="quote-section reveal">
+            <div class="container">
+                <span class="quote-mark"aria-hidden="true">“</span>
+                <h2>O SEU VISUAL FALA<br>ANTES DE VOCÊ.</h2>
+                <p>Cuide da sua imagem. Valorize sua identidade.</p>
+            </div>
+        </section>
+
+
+        <!-- AGENDAMENTO -->
+        <section class="booking section reveal" id="agendamento">
+            <div class="container booking-content">
+
+                <div>
+                    <span class="eyebrow">SEU PRÓXIMO VISUAL COMEÇA AQUI</span>
+                    <h2>PRONTO PARA<br>RENOVAR O <span>ESTILO?</span></h2>
+                    <p>Escolha seu horário e venha viver a experiência Barber Club.</p>
+                </div>
+
+                <a
+                    href="https://wa.me/551199999999?text=Olá!%20Gostaria%20de%20agendar%20um%20horário."
+                    class="btn btn-primary whatsapp-button"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    AGENDAR PELO WHATSAPP ↗
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="contact section reveal" id="contato">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">ESTAMOS ESPERANDO VOCÊ</span>
+                    <h2>FALE <span>CONOSCO</span></h2>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-item">
+                        <span class="contact-icon" aria-hidden="true">⌖</span>
+                        <h3>ENDEREÇO</h3>
+                        <p>Rua Exemplo, 123<br>Centro - São Paulo/SP</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon" aria-hidden="true">◷</span>
+                        <h3>HORÁRIOS</h3>
+                        <p>Terça a sábado<br>09h às 20h</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon" aria-hidden="true">☎</span>
+                        <h3>TELEFONE</h3>
+                        <p>5511999999999</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="#inicio" class="logo">
+                BARBER<span>CLUB</span>
+                <small>ESTILO É IDENTIDADE</small>
+            </a>
+
+            <p>© <span id="current-year"></span> Barber Club. Projeto demonstrativo VITRA WEB.</p>
+
+            <a href="#inicio" class="back-top">VOLTAR AO TOPO ↑</a>
+
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
